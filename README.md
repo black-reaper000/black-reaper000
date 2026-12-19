@@ -7,5 +7,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/centipede-quote.svg" alt="crawling forward to become a masterpiece" width="100%" />
+  <img src="./assets/ascii-centipede.svg" alt="crawling forward to become a masterpiece" width="100%" />
 </p>
