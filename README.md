@@ -8,6 +8,12 @@
   <img src="./assets/ticker-strip.svg" alt="Player contact, arm bracing, post-fall recovery and motion tracking" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/black-reaper000">
+    <img src="./assets/kaneki-megatron-17s.gif" alt="Kaneki from Tokyo Ghoul with a CRT scanline effect" width="100%" />
+  </a>
+</p>
+
 ## AI for NPCs
 
 What should an NPC do when a player knocks it off balance? In [M06 NPC Physics](https://github.com/black-reaper000/m06-npc-physics), I’m testing whether a character can brace for impact and get back on its feet.
