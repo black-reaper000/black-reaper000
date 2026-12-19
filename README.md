@@ -6,11 +6,6 @@
   <img src="./assets/kaneki-megatron-17s.gif" alt="Kaneki from Tokyo Ghoul" width="100%" />
 </p>
 
-### Tech stack
-
-| Area | Tools |
-| --- | --- |
-| Motion tracking | NVIDIA ProtoMotions 3 · SOMA |
-| Physics simulation | MuJoCo 3.5.0 · CPU |
-| Reinforcement learning | Python 3.11 · PyTorch 2.11.0 · PPO |
-| GPU benchmarks | CUDA 12.8 · MuJoCo Warp |
+<p align="center">
+  <img src="./assets/centipede-quote.svg" alt="crawling forward to become a masterpiece" width="100%" />
+</p>
